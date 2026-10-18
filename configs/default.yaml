@@ -1,0 +1,16 @@
+seed: 42
+data_dir: data/processed
+output_dir: outputs/minilm-lora
+model_name: sentence-transformers/all-MiniLM-L6-v2   # small, fast; swap for intfloat/e5-base-v2 etc.
+max_length: 256
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.1
+  target_modules: [query, value]
+lr: 2.0e-4
+batch_size: 64
+epochs: 3
+temperature: 0.05
+max_train_examples: null   # e.g. 50000 for a quick run
+eval_examples: 5000        # validation subsample per epoch
