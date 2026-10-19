@@ -49,19 +49,6 @@ python -m src.evaluate --config configs/default.yaml
 pytest -q
 ```
 
-## Results
-
-Test set, leave-one-out, ranking over the full item catalogue:
-
-<!-- filled in from results/test_metrics.md after running step 3 -->
-| model | Recall@10 | NDCG@10 | MRR@10 |
-|---|---|---|---|
-| popularity | – | – | – |
-| base encoder (zero-shot) | – | – | – |
-| LoRA fine-tuned | – | – | – |
-
-Per-epoch validation metrics and loss are in `outputs/*/train_history.json`.
-
 ## Repository layout
 
 ```
