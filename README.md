@@ -1,3 +1,10 @@
+## License
+
+© 2026 Priya Arumugam. All rights reserved.
+
+This repository is shared for portfolio viewing only. You may read the code,
+but please do not copy, modify, or reuse it without my written permission.
+
 # LoRA fine-tuning of a Hugging Face encoder for product recommendation
 
 Next-item recommendation framed as text retrieval: given the titles of the last products a customer
